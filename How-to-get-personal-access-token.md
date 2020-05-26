@@ -1,4 +1,3 @@
-# How to get personal access token
 1. Open https://vkhost.github.io/
 2. Press `Настройки` button ([example](https://i.imgur.com/yURydnl.png))
 3. Click `[снять все]` and then select `Доступ в любое время` and `Группы` ([example](https://i.imgur.com/8T7Aefe.png))
